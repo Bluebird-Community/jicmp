@@ -76,16 +76,6 @@
     <system>GitHub Issues</system>
     <url>https://github.com/Bluebird-Community/jicmp/issues</url>
   </issueManagement>
-  <distributionManagement>
-	<snapshotRepository>
-	  <id>cloudsmith</id>
-	  <url>https://maven.cloudsmith.io/bluebird/bbo-third-party/</url>
-	</snapshotRepository>
-	<repository>
-	  <id>cloudsmith</id>
-	  <url>https://maven.cloudsmith.io/bluebird/bbo-third-party/</url>
-    </repository>
-  </distributionManagement>
   <build>
     <plugins>
       <plugin>
